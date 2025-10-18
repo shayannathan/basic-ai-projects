@@ -5,9 +5,10 @@ Create a `.env` file in your directory with variable `OPENAI_API_KEY=`and paste 
 `uv run main.py`
 
 ## Learnings from Project
+* Followed Tutorial -> https://www.youtube.com/watch?v=XZdY15sHUa8
 * UV Python package and project manager alternative to pip https://docs.astral.sh/uv/
 * How to get API Key from OpenAI to gain access to LLM
-* Packages langgraph langchain python-dotenv langchain-openai
+* Packages `langgraph` `langchain` `python-dotenv` `langchain-openai`
 
 
 ## Tips
